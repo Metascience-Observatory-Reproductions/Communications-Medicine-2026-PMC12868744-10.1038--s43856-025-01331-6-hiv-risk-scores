@@ -11,6 +11,10 @@
 
 Mesinovic M, Bich HH, Trieu LV, Quoc VN, Thanh NN, Hoang TAN, Hoang MTV, Khanh PNQ, Vo XH, Hong PV, Van KLD, Minh YL, Thwaites L, Zhu T. "Foundation models enable wearable signal screening for cardiovascular disease among people living with HIV". *Communications Medicine* 6, article 72 (2026). DOI: [10.1038/s43856-025-01331-6](https://doi.org/10.1038/s43856-025-01331-6). Europe PMC: [PMC12868744](https://europepmc.org/article/PMC/PMC12868744).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary Data 1 (`43856_2025_1331_MOESM1_ESM.xlsx`, open access in the PMC bucket) has one sheet with the columns `Patient_ID`, `CVD_Status`, `Framingham`, `DAD`, `Random_Forest`, `PaPaGei` and 16 patient rows. `Communications-Medicine-2026-PMC12868744-10.1038--s43856-025-01331-6-hiv-risk-scores.csv` is a transcription (values read with openpyxl, nothing rounded).
@@ -191,7 +195,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "M.M. is supported by the Rhodes Trust and the EPSRC CDT Health Data Science. T.Z. is supported by the Royal Academy of Engineering. L.T. is funded by the Wellcome Trust."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
